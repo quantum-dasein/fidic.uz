@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:31:13.667Z",
+  "generatedAt": "2026-12-03T07:22:17.174Z",
   "source": {
     "name": "World Bank Procurement Notices",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement",
@@ -16,12 +16,28 @@
     "Armenia"
   ],
   "counts": {
-    "total": 3042,
-    "open": 6,
+    "total": 3043,
+    "open": 7,
     "awards": 2403
   },
   "archiveFrom": "2019-01-01",
   "notices": [
+    {
+      "id": "OP00484909",
+      "country": "Uzbekistan",
+      "projectId": "P162263",
+      "projectName": "Water Services and Institutional Support Project",
+      "title": "Design, Engineering, Supply, Installation, Testing and Commissioning of Ground-Mounted Grid-Connected Solar PV Systems at Selected Water Supply and Wastewater Treatment Facilities in the Syrdarya Region of the Republic of Uzbekistan.",
+      "reference": "WASIS-F-ICB-04",
+      "noticeType": "Invitation for Bids",
+      "method": "Request for Bids",
+      "noticeDate": "2026-12-01",
+      "deadline": "2027-01-04",
+      "deadlineTime": "16:00",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484909",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P162263",
+      "firstSeen": "2026-12-03"
+    },
     {
       "id": "OP00484500",
       "country": "Uzbekistan",
