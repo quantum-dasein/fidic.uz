@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:22:17.174Z",
+  "generatedAt": "2026-12-04T14:51:27.394Z",
   "source": {
     "name": "World Bank Procurement Notices",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement",
@@ -16,12 +16,28 @@
     "Armenia"
   ],
   "counts": {
-    "total": 3043,
+    "total": 3044,
     "open": 7,
-    "awards": 2403
+    "awards": 2404
   },
   "archiveFrom": "2019-01-01",
   "notices": [
+    {
+      "id": "OP00485404",
+      "country": "Uzbekistan",
+      "projectId": "P158372",
+      "projectName": "Agriculture Modernization Project",
+      "title": "Engineering, Procurement and Construction on Turnkey Basis the Centre of Excellence for Agriculture Research",
+      "reference": "AMP/C1/CW/26",
+      "noticeType": "Contract Award",
+      "method": "Request for Proposals",
+      "noticeDate": "2026-12-03",
+      "deadline": null,
+      "deadlineTime": null,
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485404",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P158372",
+      "firstSeen": "2026-12-04"
+    },
     {
       "id": "OP00484909",
       "country": "Uzbekistan",
