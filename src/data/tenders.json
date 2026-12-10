@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:59:27.658Z",
+  "generatedAt": "2026-12-10T22:44:36.967Z",
   "source": {
     "name": "World Bank Procurement Notices",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement",
@@ -16,12 +16,44 @@
     "Armenia"
   ],
   "counts": {
-    "total": 3044,
-    "open": 7,
-    "awards": 2404
+    "total": 3046,
+    "open": 6,
+    "awards": 2406
   },
   "archiveFrom": "2019-01-01",
   "notices": [
+    {
+      "id": "OP00486549",
+      "country": "Uzbekistan",
+      "projectId": "P176060",
+      "projectName": "Clean Energy for Buildings in Uzbekistan",
+      "title": "Capital renovation of Kindergarten No. 5, Dostlik mahalla, Gallaorol district, Jizzakh region.",
+      "reference": "UZ-CEBU_NAEE-CW-RFB-18/Q-03",
+      "noticeType": "Contract Award",
+      "method": "Request for Bids",
+      "noticeDate": "2026-12-09",
+      "deadline": null,
+      "deadlineTime": null,
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486549",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P176060",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "OP00486531",
+      "country": "Uzbekistan",
+      "projectId": "P176060",
+      "projectName": "Clean Energy for Buildings in Uzbekistan",
+      "title": "Capital renovation of School No. 47, Sanaat mahalla, Kungrad district, Republic of Karakalpakstan.",
+      "reference": "UZ-CEBU_NAEE-CW-RFB-2/Q-01",
+      "noticeType": "Contract Award",
+      "method": "Request for Bids",
+      "noticeDate": "2026-12-09",
+      "deadline": null,
+      "deadlineTime": null,
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486531",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P176060",
+      "firstSeen": "2026-12-10"
+    },
     {
       "id": "OP00485404",
       "country": "Uzbekistan",
