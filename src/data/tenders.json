@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:31:28.981Z",
+  "generatedAt": "2026-12-12T22:11:51.466Z",
   "source": {
     "name": "World Bank Procurement Notices",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement",
@@ -16,12 +16,28 @@
     "Armenia"
   ],
   "counts": {
-    "total": 3066,
-    "open": 6,
+    "total": 3067,
+    "open": 7,
     "awards": 2426
   },
   "archiveFrom": "2019-01-01",
   "notices": [
+    {
+      "id": "OP00487013",
+      "country": "Tajikistan",
+      "projectId": "P178831",
+      "projectName": "Tajikistan Millati Solim Project",
+      "title": "Rehabilitation of DHC and RHS: Lot 1 - Rehabilitation of DHC in the center of Ayni Dis.; Lot 2 - Rehabilitation of Pokhut RHC in Ayni Dis.; Lot 3 - Rehabilitation of Chashmasor RHC in Shahriston Dis.; Lot 4 - Rehabilitation of Palos RHC in Buston City.",
+      "reference": "MOHSP/TMSP/RFB-W/026/005",
+      "noticeType": "Invitation for Bids",
+      "method": "Request for Bids",
+      "noticeDate": "2026-12-11",
+      "deadline": "2027-01-08",
+      "deadlineTime": "15:00",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487013",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P178831",
+      "firstSeen": "2026-12-12"
+    },
     {
       "id": "OP00476300",
       "country": "Georgia",
