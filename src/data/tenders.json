@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:11:51.466Z",
+  "generatedAt": "2026-12-13T21:37:25.850Z",
   "source": {
     "name": "World Bank Procurement Notices",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement",
@@ -16,12 +16,28 @@
     "Armenia"
   ],
   "counts": {
-    "total": 3067,
+    "total": 3068,
     "open": 7,
-    "awards": 2426
+    "awards": 2427
   },
   "archiveFrom": "2019-01-01",
   "notices": [
+    {
+      "id": "OP00487136",
+      "country": "Uzbekistan",
+      "projectId": "P162263",
+      "projectName": "Water Services and Institutional Support Project",
+      "title": "Construction of the WWTP in the city of Nukus",
+      "reference": "KSP-W-ICB-01",
+      "noticeType": "Contract Award",
+      "method": "Request for Bids",
+      "noticeDate": "2026-12-12",
+      "deadline": null,
+      "deadlineTime": null,
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487136",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P162263",
+      "firstSeen": "2026-12-13"
+    },
     {
       "id": "OP00487013",
       "country": "Tajikistan",
