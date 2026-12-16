@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:44:51.708Z",
+  "generatedAt": "2026-12-16T02:20:10.957Z",
   "source": {
     "name": "World Bank Procurement Notices",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement",
@@ -16,12 +16,76 @@
     "Armenia"
   ],
   "counts": {
-    "total": 3068,
+    "total": 3072,
     "open": 7,
-    "awards": 2427
+    "awards": 2430
   },
   "archiveFrom": "2019-01-01",
   "notices": [
+    {
+      "id": "OP00487234",
+      "country": "Uzbekistan",
+      "projectId": "P176060",
+      "projectName": "Clean Energy for Buildings in Uzbekistan",
+      "title": "Capital renovation of Family Polyclinic No. 6, Guliston mahalla, Margilan city, Fergana region.",
+      "reference": "UZ-CEBU_NAEE-CW-RFB-50/Q-13",
+      "noticeType": "Contract Award",
+      "method": "Request for Bids",
+      "noticeDate": "2026-12-14",
+      "deadline": null,
+      "deadlineTime": null,
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487234",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P176060",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "OP00487250",
+      "country": "Uzbekistan",
+      "projectId": "P176060",
+      "projectName": "Clean Energy for Buildings in Uzbekistan",
+      "title": "Capital renovation of Kindergarten No. 2, Bulungur mahalla, Bulungur district, Samarkand region.",
+      "reference": "UZ-CEBU_NAEE-CW-RFB-31/Q-15",
+      "noticeType": "Contract Award",
+      "method": "Request for Bids",
+      "noticeDate": "2026-12-14",
+      "deadline": null,
+      "deadlineTime": null,
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487250",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P176060",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "OP00487233",
+      "country": "Uzbekistan",
+      "projectId": "P176060",
+      "projectName": "Clean Energy for Buildings in Uzbekistan",
+      "title": "Capital renovation of School No. 4, Qovunchitepa mahalla, Yangiyul city, Tashkent region.",
+      "reference": "UZ-CEBU_NAEE-CW-RFB-41/Q-12",
+      "noticeType": "Contract Award",
+      "method": "Request for Bids",
+      "noticeDate": "2026-12-14",
+      "deadline": null,
+      "deadlineTime": null,
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487233",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P176060",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "OP00487383",
+      "country": "Georgia",
+      "projectId": "P175629",
+      "projectName": "Georgia Resilient Agriculture, Irrigation, and Land Project",
+      "title": "Rehabilitation of the Tashiskari Irrigation System distribution on-farm network",
+      "reference": "GR/W/RFB/03-2",
+      "noticeType": "Invitation for Bids",
+      "method": "Request for Bids",
+      "noticeDate": "2026-12-14",
+      "deadline": "2027-01-26",
+      "deadlineTime": "14:00",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487383",
+      "projectUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P175629",
+      "firstSeen": "2026-12-16"
+    },
     {
       "id": "OP00487136",
       "country": "Uzbekistan",
